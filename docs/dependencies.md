@@ -1,3 +1,0 @@
-# Dependencies
-
-Dependencies per implementation.

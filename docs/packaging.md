@@ -1,3 +1,0 @@
-# Packaging
-
-Packaging and distribution.

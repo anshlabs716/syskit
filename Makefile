@@ -6,7 +6,7 @@ CFLAGS ?= -O2 -Wall -Wextra
 .PHONY: all clean
 
 all:
-	@echo "No default build target configured yet. See docs/building.md."
+	@echo "No default build target configured yet. See README.md."
 
 clean:
 	@echo "Nothing to clean."
